@@ -13,7 +13,7 @@
 
 <p align="center"><b>English</b> · 🇩🇪 <a href="README.de.md">Deutsche Anleitung</a></p>
 
-"Kühli" is a friendly nickname for a fridge in German. Say it like "KOO-lee".
+"Kühli" is a friendly nickname for a fridge in German. Say it like "COO-lee".
 
 ## What Kühli does
 
