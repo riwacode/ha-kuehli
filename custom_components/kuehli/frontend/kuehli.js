@@ -1,5 +1,5 @@
 /* Kühli: Karte und Seite für den Vorrat. Die Daten liegen in der Integration „kuehli“. */
-export const VERSION = '1.1.0';
+export const VERSION = '1.1.1';
 const NIE = 'nie'; // im Formular: bewusst ohne Datum
 const HTML = typeof HTMLElement === 'undefined' ? class {} : HTMLElement;
 
