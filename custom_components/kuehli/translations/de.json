@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kühli einrichten",
+        "description": "Kühli merkt sich, was im Haus ist und wie lange es hält. Nach dem Einrichten findest du ihn links in der Seitenleiste."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Kühli ist schon eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kühli anpassen",
+        "description": "Alle Felder sind freiwillig.",
+        "data": {
+          "shopping_list": "Vorhandene Einkaufsliste",
+          "recipe_sensor": "Sensor mit Rezeptideen",
+          "recipe_topic": "MQTT-Thema für Rezeptaufträge"
+        },
+        "data_description": {
+          "shopping_list": "Leer lassen, dann führt Kühli eine eigene Liste.",
+          "recipe_sensor": "Nur nötig, wenn ein Bot Rezeptideen liefert.",
+          "recipe_topic": "Darüber bittet Kühli den Bot um Rezepte."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "due": {
+        "name": "Bald fällig",
+        "unit_of_measurement": "Sachen"
+      }
+    },
+    "todo": {
+      "list": {
+        "name": "Einkaufszettel"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "domain": "kuehli",
+  "name": "Kühli",
+  "after_dependencies": [
+    "mqtt"
+  ],
+  "codeowners": [
+    "@riwacode"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http",
+    "panel_custom",
+    "todo",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/riwacode/ha-Kuehli",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/riwacode/ha-Kuehli/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

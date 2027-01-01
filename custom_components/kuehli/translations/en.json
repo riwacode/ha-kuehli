@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Kühli",
+        "description": "Kühli keeps track of what is in your home and how long it lasts. You will find it in the sidebar afterwards. The card itself is in German."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Kühli is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Adjust Kühli",
+        "description": "All fields are optional.",
+        "data": {
+          "shopping_list": "Existing shopping list",
+          "recipe_sensor": "Sensor with recipe ideas",
+          "recipe_topic": "MQTT topic for recipe requests"
+        },
+        "data_description": {
+          "shopping_list": "Leave empty to let Kühli keep its own list.",
+          "recipe_sensor": "Only needed if a bot provides recipe ideas.",
+          "recipe_topic": "Kühli uses it to ask the bot for recipes."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "due": {
+        "name": "Due soon",
+        "unit_of_measurement": "items"
+      }
+    },
+    "todo": {
+      "list": {
+        "name": "Shopping list"
+      }
+    }
+  }
+}
