@@ -1,108 +1,128 @@
-<p align="center"><img src="docs/bilder/titel.png" alt="Kühli auf Tablet und Handy" width="100%"></p>
+<p align="center"><img src="docs/bilder/en/titel.png" alt="Kühli on a tablet and a phone" width="100%"></p>
 
 <p align="center">
-  <b>Kühli merkt sich, was im Haus ist, wie lange es hält und was auf den Einkaufszettel muss.</b><br>
-  Eine Integration für Home Assistant. Keine weitere App, kein Konto, keine Cloud für deinen Vorrat.
+  <b>Kühli remembers what you have at home, how long it lasts and what belongs on the shopping list.</b><br>
+  An integration for Home Assistant. No extra app, no account, no cloud for your supplies.
 </p>
 
 <p align="center">
   <a href="https://github.com/riwacode/ha-kuehli/releases"><img src="https://img.shields.io/github/v/tag/riwacode/ha-kuehli?label=Version&color=0a7f96" alt="Version"></a>
   <a href="https://github.com/riwacode/ha-kuehli/actions"><img src="https://img.shields.io/github/actions/workflow/status/riwacode/ha-kuehli/pruefen.yml?label=Tests" alt="Tests"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Lizenz-MIT-1d6b3a" alt="Lizenz MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-1d6b3a" alt="MIT license"></a>
 </p>
 
-<p align="center"><b>Deutsch</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>English</b> · 🇩🇪 <a href="README.de.md">Deutsche Anleitung</a></p>
 
-## Was Kühli kann
+"Kühli" is a friendly nickname for a fridge in German. Say it like "KOO-lee".
 
-- **Sagt, was zuerst weg muss.** Je nachdem, wie es um deinen Vorrat steht, schaut er froh oder besorgt.
-- **Einräumen in Sekunden.** Barcode scannen oder Namen tippen. Name und Packungsgröße schlägt Kühli vor, den passenden Platz auch.
-- **Rechnet mit Resten.** „Noch 400 ml von 1 l“ statt nur „1 Packung“.
-- **Füllt den Einkaufszettel selbst.** Was immer da sein soll, landet drauf, sobald es leer ist. Beim Einräumen wird es abgehakt.
-- **Nicht nur Lebensmittel.** Batterien, Toilettenpapier, Windeln, Putzmittel: eigener Platz, kein Datum nötig.
-- **Buchungen lassen sich rückgängig machen.** Ein Fingertipp direkt danach genügt.
-- **Auf allen Geräten gleichzeitig aktuell**, hell und dunkel, vom Handy bis zum Wandtablet.
-- **Spricht Deutsch und Englisch**, je nach Sprache in deinem Home-Assistant-Profil.
+## What Kühli does
 
-## So sieht es aus
+- **Tells you what to use first.** His face shows how your supplies are doing, from happy to worried.
+- **Puts things away in seconds.** Scan a barcode or type a name. Kühli suggests the name, the pack size and the right place.
+- **Keeps track of leftovers.** "400 ml of 1 l left" instead of just "1 pack".
+- **Fills the shopping list for you.** Anything you always want in stock goes on the list when it runs out, and is ticked off when you put it away.
+- **Not just food.** Batteries, toilet paper, diapers, cleaning products: each with its own place, no date needed.
+- **Lets you undo bookings.** One tap right after you put something away or use it up.
+- **Stays in sync on all your devices**, in light and dark mode, from phone to wall tablet.
+- **Speaks English and German.** Kühli follows the language of your Home Assistant profile.
 
-| Alles auf einen Blick | Artikel | Einräumen |
+## What it looks like
+
+| Everything at a glance | Item | Putting things away |
 |:---:|:---:|:---:|
-| <img src="docs/bilder/handy.png" width="250" alt="Übersicht auf dem Handy"> | <img src="docs/bilder/artikel.png" width="250" alt="Milch mit angebrochener Packung"> | <img src="docs/bilder/einraeumen.png" width="250" alt="Neuen Artikel einräumen"> |
+| <img src="docs/bilder/en/handy.png" width="250" alt="Overview on a phone"> | <img src="docs/bilder/en/artikel.png" width="250" alt="Milk with an opened pack"> | <img src="docs/bilder/en/einraeumen.png" width="250" alt="Adding a new item"> |
 
-| Haushalt und Bad | Einkaufszettel | Dunkel |
+| Household and bathroom | Shopping list | Dark mode |
 |:---:|:---:|:---:|
-| <img src="docs/bilder/haushalt.png" width="250" alt="Toilettenpapier, Windeln und Zahnpasta"> | <img src="docs/bilder/zettel.png" width="250" alt="Einkaufszettel"> | <img src="docs/bilder/dunkel.png" width="250" alt="Dunkle Ansicht"> |
+| <img src="docs/bilder/en/haushalt.png" width="250" alt="Toilet paper, diapers and toothpaste"> | <img src="docs/bilder/en/zettel.png" width="250" alt="Shopping list"> | <img src="docs/bilder/en/dunkel.png" width="250" alt="Dark mode"> |
 
-<p align="center"><img src="docs/bilder/uebersicht.png" width="820" alt="Kühli in der Seitenleiste von Home Assistant"></p>
+<p align="center"><img src="docs/bilder/en/uebersicht.png" width="820" alt="Kühli in the Home Assistant sidebar"></p>
 
-## Installieren
+## Installation
 
-**Über HACS oder den Marketplace in Home Assistant**
+**With HACS or the marketplace in Home Assistant**
 
-1. Eigenes Repository hinzufügen: `https://github.com/riwacode/ha-kuehli`, Kategorie **Integration**
-2. **Kühli** herunterladen und Home Assistant neu starten
-3. **Einstellungen → Geräte & Dienste → Integration hinzufügen → Kühli**
+1. Add a custom repository: `https://github.com/riwacode/ha-kuehli`, category **Integration**
+2. Download **Kühli** and restart Home Assistant
+3. **Settings → Devices & services → Add integration → Kühli**
 
-**Von Hand:** den Ordner `custom_components/kuehli` nach `/config/custom_components/` kopieren, neu starten, weiter mit Schritt 3.
+**By hand:** copy the folder `custom_components/kuehli` to `/config/custom_components/`, restart and continue with step 3.
 
-Danach steht Kühli links in der Seitenleiste. Die Karte ist schon eingebunden und lässt sich auch in jedes Dashboard setzen:
+Kühli then appears in the sidebar. The card is already registered, so you can also add it to any dashboard:
 
 ```yaml
 type: custom:kuehli-card
 ```
 
-Getestet mit Home Assistant 2026.12.
+Tested with Home Assistant 2026.12.
 
-## Einstellen
+## Getting started
 
-Alles freiwillig, unter **Einstellungen → Geräte & Dienste → Kühli → Konfigurieren**:
+1. Open Kühli and tap **Put away**.
+2. Scan the barcode or type the name.
+3. Choose the amount, pack size, best-before date and place. Kühli fills in what it can.
+4. Used something? Tap the item, then **Used one up**, **Opened** or **Thrown away**.
 
-| Feld | Wofür |
+Kühli starts with a fridge, a freezer and a pantry. Their names follow the system language of Home Assistant when you install it. You can add, rename and delete places at any time.
+
+Tap Kühli himself to see the items he is talking about.
+
+## Settings
+
+All optional, under **Settings → Devices & services → Kühli → Configure**:
+
+| Field | What it is for |
 |---|---|
-| Vorhandene Einkaufsliste | Kühli nutzt deine Liste statt einer eigenen |
-| Sensor mit Rezeptideen, MQTT-Thema | Für einen eigenen Rezept-Bot. Ohne beides bleibt der Bereich ausgeblendet |
+| Existing shopping list | Kühli uses your list instead of its own |
+| Sensor with recipe ideas, MQTT topic | For your own recipe bot. Without both, that section stays hidden |
 
-## Für Automationen
+## Automations
 
-`sensor.kuhli_bald_fallig` zählt, was in den nächsten drei Tagen abläuft oder schon drüber ist. Die Liste steht im Attribut `items`. Jeden Morgen eine Nachricht:
+The sensor **Due soon** counts what expires within the next three days or already has. The details are in its `items` attribute. Its entity ID depends on your system language: `sensor.kuhli_due_soon` in English, `sensor.kuhli_bald_fallig` in German. A message every morning:
 
 ```yaml
-alias: Kühli am Morgen
+alias: Kühli in the morning
 triggers:
   - trigger: time
     at: "08:10:00"
 conditions:
   - condition: numeric_state
-    entity_id: sensor.kuhli_bald_fallig
+    entity_id: sensor.kuhli_due_soon
     above: 0
 actions:
   - action: notify.notify
     data:
-      title: Das muss bald weg
+      title: Use these soon
       message: >-
-        {{ state_attr('sensor.kuhli_bald_fallig', 'items') | map(attribute='name') | unique | join(', ') }}
+        {{ state_attr('sensor.kuhli_due_soon', 'items') | map(attribute='name') | unique | join(', ') }}
 ```
 
-## Barcodes scannen
+## Scanning barcodes
 
-- **Home-Assistant-App:** Knopf neben dem Suchfeld, nutzt die Kamera.
-- **Handscanner** am PC oder Tablet: einfach scannen, Kühli erkennt ihn von selbst.
+- **Home Assistant app:** the button next to the search field uses the camera.
+- **Handheld scanner** on a PC or tablet: just scan, Kühli notices it by itself.
 
-## Deine Daten
+## Good to know
 
-Der Vorrat liegt nur in deinem Home Assistant und ist in dessen Backup enthalten. Zum Nachschlagen eines unbekannten Barcodes fragt Kühli bei [Open Food Facts](https://world.openfoodfacts.org) nach und schickt dabei nur die Barcodenummer. Entfernst du die Integration, wird auch der Vorrat gelöscht.
+- Pack sizes are metric (g, kg, ml, l) or pieces. Ounces and pounds are not supported yet.
+- Kühli recognizes many common English and German product names to suggest a place and a picture. If it does not know one, you choose the place yourself.
 
-## Mitbauen
+## Your data
+
+Your supplies are stored only in your Home Assistant and are part of its backup. To look up an unknown barcode, Kühli asks [Open Food Facts](https://world.openfoodfacts.org) and sends only the barcode number. If you remove the integration, your supplies are deleted too.
+
+## Contributing
 
 ```bash
-npm test               # Logik von Karte und Vorrat
-tests/ha.sh start      # leeres Home Assistant in Docker auf Port 8199
-node tests/ha.mjs      # alle Befehle im echten Home Assistant
+npm test               # logic of the card and the pantry
+tests/ha.sh start      # empty Home Assistant in Docker on port 8199
+node tests/ha.mjs      # all commands in a real Home Assistant
 ```
 
-Fehler gefunden oder eine Idee? Gern als [Issue](https://github.com/riwacode/ha-kuehli/issues).
+The code comments are in German. All card texts and their English versions are in the `EN` table in `custom_components/kuehli/frontend/kuehli.js`.
 
-## Lizenz
+Found a bug or have an idea? Please open an [issue](https://github.com/riwacode/ha-kuehli/issues), in English or German.
+
+## License
 
 [MIT](LICENSE)
