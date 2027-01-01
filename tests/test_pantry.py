@@ -103,6 +103,11 @@ class PantryTest(unittest.TestCase):
         self.p.delete_product(rice["id"])
         self.assertEqual(self.p.data["barcodes"], [])
 
+    def test_first_places_follow_language(self):
+        names = lambda *x: [l["name"] for l in m.Pantry(None, *x).data["locations"]]
+        self.assertEqual(names("en-GB"), ["Fridge", "Freezer", "Pantry"])
+        self.assertEqual(names("de"), names())
+
     def test_load_only_into_empty_and_checked(self):
         data = self.p.snapshot()
         with self.assertRaises(m.PantryError):

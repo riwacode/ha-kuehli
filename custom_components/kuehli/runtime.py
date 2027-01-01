@@ -32,7 +32,7 @@ class KuehliRuntime:
         self._store = store(hass)
 
     async def async_load(self) -> None:
-        self.pantry = Pantry(await self._store.async_load())
+        self.pantry = Pantry(await self._store.async_load(), self.hass.config.language)
 
     async def async_save_now(self) -> None:
         await self._store.async_save(self.pantry.data)

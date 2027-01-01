@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Set up Kühli",
-        "description": "Kühli keeps track of what is in your home and how long it lasts. You will find it in the sidebar afterwards. The card itself is in German."
+        "description": "Kühli keeps track of what is in your home and how long it lasts. You will find it in the sidebar afterwards."
       }
     },
     "abort": {

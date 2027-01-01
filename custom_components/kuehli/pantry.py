@@ -38,8 +38,8 @@ def _same(a: str, b: str) -> bool:
     return a.strip().casefold() == b.strip().casefold()
 
 
-def empty() -> dict[str, Any]:
-    names = ("Kühlschrank", "Gefrierschrank", "Vorratsschrank")
+def empty(language: str = "de") -> dict[str, Any]:
+    names = ("Kühlschrank", "Gefrierschrank", "Vorratsschrank") if language.startswith("de") else ("Fridge", "Freezer", "Pantry")
     return {
         "next": len(names) + 1,
         "products": [],
@@ -52,8 +52,8 @@ def empty() -> dict[str, Any]:
 
 
 class Pantry:
-    def __init__(self, data: dict[str, Any] | None = None) -> None:
-        self.data = data or empty()
+    def __init__(self, data: dict[str, Any] | None = None, language: str = "de") -> None:
+        self.data = data or empty(language)
 
     # --- Nachsehen ---
     def _find(self, table: str, item_id: int, text: str) -> dict[str, Any]:

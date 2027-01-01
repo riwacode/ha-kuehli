@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/riwacode/ha-Kuehli/releases"><img src="https://img.shields.io/github/v/release/riwacode/ha-Kuehli?label=Version&color=0a7f96" alt="Version"></a>
-  <a href="https://github.com/riwacode/ha-Kuehli/actions"><img src="https://img.shields.io/github/actions/workflow/status/riwacode/ha-Kuehli/pruefen.yml?label=Tests" alt="Tests"></a>
+  <a href="https://github.com/riwacode/ha-kuehli/releases"><img src="https://img.shields.io/github/v/tag/riwacode/ha-kuehli?label=Version&color=0a7f96" alt="Version"></a>
+  <a href="https://github.com/riwacode/ha-kuehli/actions"><img src="https://img.shields.io/github/actions/workflow/status/riwacode/ha-kuehli/pruefen.yml?label=Tests" alt="Tests"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lizenz-MIT-1d6b3a" alt="Lizenz MIT"></a>
 </p>
 
-> **English:** Kühli is a pantry tracker for Home Assistant with best-before dates, barcode lookup and a shopping list. The card is in German only for now.
+<p align="center"><b>Deutsch</b> · <a href="README.en.md">English</a></p>
 
 ## Was Kühli kann
 
@@ -20,8 +20,9 @@
 - **Rechnet mit Resten.** „Noch 400 ml von 1 l“ statt nur „1 Packung“.
 - **Füllt den Einkaufszettel selbst.** Was immer da sein soll, landet drauf, sobald es leer ist. Beim Einräumen wird es abgehakt.
 - **Nicht nur Lebensmittel.** Batterien, Toilettenpapier, Windeln, Putzmittel: eigener Platz, kein Datum nötig.
-- **Alles lässt sich rückgängig machen.** Ein Fingertipp nach jeder Buchung genügt.
+- **Buchungen lassen sich rückgängig machen.** Ein Fingertipp direkt danach genügt.
 - **Auf allen Geräten gleichzeitig aktuell**, hell und dunkel, vom Handy bis zum Wandtablet.
+- **Spricht Deutsch und Englisch**, je nach Sprache in deinem Home-Assistant-Profil.
 
 ## So sieht es aus
 
@@ -39,7 +40,7 @@
 
 **Über HACS oder den Marketplace in Home Assistant**
 
-1. Eigenes Repository hinzufügen: `https://github.com/riwacode/ha-Kuehli`, Kategorie **Integration**
+1. Eigenes Repository hinzufügen: `https://github.com/riwacode/ha-kuehli`, Kategorie **Integration**
 2. **Kühli** herunterladen und Home Assistant neu starten
 3. **Einstellungen → Geräte & Dienste → Integration hinzufügen → Kühli**
 
@@ -100,7 +101,7 @@ tests/ha.sh start      # leeres Home Assistant in Docker auf Port 8199
 node tests/ha.mjs      # alle Befehle im echten Home Assistant
 ```
 
-Fehler gefunden oder eine Idee? Gern als [Issue](https://github.com/riwacode/ha-Kuehli/issues).
+Fehler gefunden oder eine Idee? Gern als [Issue](https://github.com/riwacode/ha-kuehli/issues).
 
 ## Lizenz
 
