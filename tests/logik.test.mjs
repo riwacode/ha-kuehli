@@ -49,8 +49,8 @@ test('Wohin gehört was: gekühlt, gefroren, Schrank, Bad, Haushalt', async () =
   for (const n of ['TK Brötchen', 'TK-Aufbackbrötchen', 'Tiefkühl Erbsen', 'Pizza Salami', 'Vanille Eis', 'Pommes', 'Rahmspinat']) assert.equal(wo(n), 3, n);
   for (const n of ['Aufbackbrötchen', 'fettarme H-Milch (1.5%)', 'Milchschokolade', 'Butterkekse', 'Thunfisch in Öl', 'Paprikapulver', 'Pizzagewürz', 'Weizenmehl 405', 'Rotkohl Apfelrotkohl', 'Wachs- Brechbohnen', 'Jasminreis', 'Meersalz', 'Soßenbinder hell', 'Pfirsichschnitten', 'Nutella']) assert.equal(wo(n), 4, n);
   for (const n of ['Frische Brötchen', 'Frische Vollmilch', 'Hackfleisch', 'Gouda', 'Eier', 'Erdbeeren', 'Knack & Back Brötchen', 'Reibekäse']) assert.equal(wo(n), 2, n);
-  for (const n of ['Toilettenpapier', 'Kokos Shampoo', 'Zahnpasta']) assert.equal(wo(n), 'Bad', n);
-  for (const n of ['Taschentücher', 'Batterien AA', 'Katzenfutter Huhn', 'Zitronenreiniger', 'Müllbeutel']) { assert.equal(wo(n), 'Haushalt', n); assert.ok(istHaus({ name: n })); }
+  for (const n of ['Toilettenpapier', 'Kokos Shampoo', 'Zahnpasta', 'Windeln Größe 4', 'Pampers', 'Feuchttücher', 'Pflaster']) assert.equal(wo(n), 'Bad', n);
+  for (const n of ['Taschentücher', 'Batterien AA', 'Katzenfutter Huhn', 'Zitronenreiniger', 'Müllbeutel', 'Staubsaugerbeutel', 'Druckerpatrone schwarz', 'Kerzen', 'Wasserfilter', 'Grillkohle']) { assert.equal(wo(n), 'Haushalt', n); assert.ok(istHaus({ name: n })); }
   assert.equal(wo('Batterien AA', [...o, { id: 7, name: 'Abstellraum' }]), 7); assert.equal(wo('Dings'), '');
   for (const n of ['Eier', 'Bunter Pfeffer', 'Petersilie', 'Backpulver', 'Deutsche Markenbutter', 'Milch']) assert.ok(!istHaus({ name: n }), n);
   assert.ok(!istHaus({ name: 'Batterien', house: false })); assert.ok(istHaus({ name: 'Dings', house: true })); assert.ok(istHaus({ name: 'Batterien', house: null }));

@@ -49,8 +49,9 @@ export function inhalt(posten) {
 const gleich = (a, b) => String(a).trim().toLowerCase() === String(b).trim().toLowerCase();
 
 const BILDER = [
+  [/windel|pampers|wickelunterlage|babypuder/, '👶'], [/feuchtt(ü|ue)ch|wischt(ü|ue)ch/, '🧻'], [/pflaster|verband/, '🩹'], [/\bkerzen?\b|teelicht/, '🕯️'], [/druckerpatrone|\btoner\b/, '🖨️'], [/grillkohle|brikett|anz(ü|ue)nder|feuerzeug|streichh/, '🔥'], [/staubsaugerbeutel/, '🗑️'],
   [/katze|katzen|kitten/, '🐱'], [/toilettenpapier|klopapier|k(ü|ue)chenrolle|k(ü|ue)chenpapier|taschent(ü|ue)ch|kosmetikt(ü|ue)ch|serviette/, '🧻'], [/batterie|akku|knopfzelle/, '🔋'], [/zahn(b(ü|ue)rste|pasta|creme|seide)|mundsp/, '🪥'],
-  [/shampoo|duschgel|sp(ü|ue)lung|bodylotion|handcreme|deo\b|sonnencreme/, '🧴'], [/waschmittel|weichsp/, '🧺'], [/seife|reiniger|sp(ü|ue)lmittel|sp(ü|ue)ltabs|schwamm|klarsp/, '🧼'], [/m(ü|ue)llbeutel|m(ü|ue)lls(ä|ae)ck/, '🗑️'], [/gl(ü|ue)hbirne|leuchtmittel/, '💡'],
+  [/shampoo|duschgel|sp(ü|ue)lung|bodylotion|handcreme|deo\b|sonnencreme/, '🧴'], [/waschmittel|weichsp/, '🧺'], [/seife|reiniger|sp(ü|ue)lmittel|sp(ü|ue)l(maschinen)?tabs|schwamm|klarsp/, '🧼'], [/m(ü|ue)llbeutel|m(ü|ue)lls(ä|ae)ck/, '🗑️'], [/gl(ü|ue)hbirne|leuchtmittel/, '💡'],
   [/hafer.?milch|milch|kakao/, '🥛'], [/butter|margarine/, '🧈'], [/k(ä|ae)se|gouda|mozzarella|feta|parmesan/, '🧀'], [/joghurt|jogurt|quark|skyr|pudding/, '🥣'],
   [/pommes|fritten/, '🍟'], [/pizza/, '🍕'], [/kartoffel|kn(ö|oe)del/, '🥔'], [/\beis\b|speiseeis|eiscreme/, '🍨'], [/\beier?\b/, '🥚'],
   [/h(ä|ae)hn|huhn|pute|chicken|nugget/, '🍗'], [/hack|steak|rind|schwein|gulasch|fleisch/, '🥩'], [/speck|bacon|schinken|salami|aufschnitt|wurst|w(ü|ue)rst/, '🥓'],
@@ -70,8 +71,8 @@ export const passt = (name, suche) => {
 };
 
 /* ---------- Wohin gehört was? ---------- */
-const BAD = /toilettenpapier|klopapier|shampoo|duschgel|duschbad|haarsp(ü|ue)lung|bodylotion|zahn(b(ü|ue)rste|pasta|creme|seide)|mundsp(ü|ue)l|\bdeo(dorant|spray|roller)?\b|rasier|wattest(ä|ae)b|wattepad|tampon|damenbinde|slipeinlage|handseife|fl(ü|ue)ssigseife|sonnencreme|handcreme/i;
-const HAUSHALT = /taschent(ü|ue)ch|kosmetikt(ü|ue)ch|k(ü|ue)chenrolle|k(ü|ue)chenpapier|serviette|batterie|\bakkus?\b|knopfzelle|gl(ü|ue)hbirne|leuchtmittel|waschmittel|weichsp(ü|ue)l|fleckenentferner|reiniger|sp(ü|ue)lmittel|sp(ü|ue)l(maschinen)?tabs|klarsp(ü|ue)l|regeneriersalz|entkalker|schw(a|ä|ae)mme?\b|m(ü|ue)llbeutel|m(ü|ue)lls(ä|ae)ck|alufolie|frischhaltefolie|backpapier|gefrierbeutel|kaffeefilter|streichh(ö|oe)lz|teelicht|(katzen|hunde|nass|trocken|tier)futter|katzenstreu|katzensnack|katzenmilch|leckerli/i;
+const BAD = /windel|pampers|wickelunterlage|feuchtt(ü|ue)ch|babypuder|\bseife|\bpflaster|verband|kontaktlinsen|toilettenpapier|klopapier|shampoo|duschgel|duschbad|haarsp(ü|ue)lung|bodylotion|zahn(b(ü|ue)rste|pasta|creme|seide)|mundsp(ü|ue)l|\bdeo(dorant|spray|roller)?\b|rasier|wattest(ä|ae)b|wattepad|tampon|damenbinde|slipeinlage|handseife|fl(ü|ue)ssigseife|sonnencreme|handcreme/i;
+const HAUSHALT = /staubsaugerbeutel|druckerpatrone|\btoner\b|\bkerzen?\b|feuerzeug|wischt(ü|ue)ch|(sp(ü|ue)l|putz)lappen|(wasser|luft)filter|filterkartusche|grillkohle|grillbrikett|anz(ü|ue)nder|streusalz|klebeband|desinfektion|blumenerde|taschent(ü|ue)ch|kosmetikt(ü|ue)ch|k(ü|ue)chenrolle|k(ü|ue)chenpapier|serviette|batterie|\bakkus?\b|knopfzelle|gl(ü|ue)hbirne|leuchtmittel|waschmittel|weichsp(ü|ue)l|fleckenentferner|reiniger|sp(ü|ue)lmittel|sp(ü|ue)l(maschinen)?tabs|klarsp(ü|ue)l|regeneriersalz|entkalker|schw(a|ä|ae)mme?\b|m(ü|ue)llbeutel|m(ü|ue)lls(ä|ae)ck|alufolie|frischhaltefolie|backpapier|gefrierbeutel|kaffeefilter|streichh(ö|oe)lz|teelicht|(katzen|hunde|nass|trocken|tier)futter|katzenstreu|katzensnack|katzenmilch|leckerli/i;
 const TK = /\btk\b|\btk-|tiefk(ü|ue)hl|tiefgefroren|gefroren|\beis\b|speiseeis|eiscreme|eisw(ü|ue)rfel|pommes|fischst(ä|ae)bchen|kroketten|rahmspinat|blattspinat|\bpizza\b(?!.*(teig|sauce|so(ß|ss)e|gew(ü|ue)rz|k(ä|ae)se|schnitte))/i;
 const HALTBAR = /aufback|\bh-(milch|sahne)|h-milch|haltbar|dose|konserve|passiert|passata|tomatenmark|kondensmilch|kaffeesahne|kokosmilch|milchpulver|milchreis|milchschoko|buttermilchpulver|erdnussbutter|butterkeks|apfelmus|thunfisch|r(ö|oe)stzwiebel|br(ü|ue)he|fond\b|pulver|gew(ü|ue)rz|so(ß|ss)enbinder|st(ä|ae)rke|mehl|zucker|salz|pfeffer|nudel|spaghetti|pasta|penne|reis\b|linsen|haferflocken|m(ü|ue)sli|cornflakes|(ö|oe)l\b|essig|honig|nutella|marmelade|konfit(ü|ue)re|kaffee|\btee\b|kakao|schoko|keks|chips|n(ü|ue)sse|kartoffel|zwiebel|knoblauch|toast|knäckebrot|zwieback|backpulver|hefe trocken|trockenhefe|wasser|cola|limo|saft|bier|wein\b|rotkohl|sauerkraut|kidneybohnen|brechbohnen|kichererbsen|pfirsich(schnitten|h(ä|ae)lften)|ananasst(ü|ue)ck|ketchup|haferdrink/i;
 const FRISCH = /frisch|milch|joghurt|jogurt|quark|skyr|pudding|k(ä|ae)se|gouda|mozzarella|feta|parmesan|butter|margarine|sahne|schmand|cr(è|e)me fra(î|i)che|hack|fleisch|steak|gulasch|h(ä|ae)hnchen|pute|wurst|w(ü|ue)rst|salami|schinken|speck|aufschnitt|lachs|forelle|fisch|garnele|\beier?\b|salat|gurke|paprika|m(ö|oe)hre|karotte|brokkoli|zucchini|champignon|pilze|lauch|radieschen|erdbeer|himbeer|heidelbeer|trauben|tofu|knack\s*&?\s*back|bl(ä|ae)tterteig|pizzateig/i;
@@ -190,8 +191,8 @@ input::placeholder{color:var(--leise);opacity:1}
 .brett{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--b),1fr));grid-auto-rows:var(--h);gap:8px}
 .ding{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;padding:12px 5px 9px;border-radius:14px;background:var(--kachel);text-align:center}
 .bild{font-size:38px;line-height:44px;height:44px}.ding .bild{font-size:var(--e);line-height:calc(var(--e) + 6px);height:calc(var(--e) + 6px)}.buchst,.ding .buchst{width:44px;height:44px;line-height:44px;border-radius:12px;background:var(--innen);font-size:22px;font-weight:650;color:var(--tint)}.ding .buchst{width:calc(var(--e) + 6px);height:calc(var(--e) + 6px);line-height:calc(var(--e) + 6px);font-size:calc(var(--e) * .58)}
-.ding b{font-size:14px;line-height:1.2;font-weight:600;overflow-wrap:anywhere;hyphens:auto;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.inhalt{max-width:100%;overflow:hidden;text-overflow:ellipsis;font-size:13px;line-height:1.15;color:var(--leise);white-space:nowrap}
+.ding b{text-wrap:balance;font-size:14px;line-height:1.2;font-weight:600;overflow-wrap:anywhere;hyphens:auto;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.inhalt{max-width:100%;overflow:hidden;text-overflow:ellipsis;font-size:13px;line-height:1.4;margin:-2px 0;color:var(--leise);white-space:nowrap}
 .mal{position:absolute;top:6px;right:8px;font-size:14px;font-weight:650;color:var(--leise)}
 .mhd{margin-top:auto;white-space:nowrap;padding:3px 8px;border-radius:9px;font-size:13px;line-height:1.2;font-weight:550}.weg{background:var(--weg-bg);color:var(--weg)}.jetzt{background:var(--jetzt-bg);color:var(--jetzt)}.bald{background:var(--bald-bg);color:var(--bald)}.gut{background:var(--gut-bg);color:var(--gut)}
 .grund{margin:0 0 9px;font-size:15px}.feld .wahl+input{margin-top:8px}
@@ -926,14 +927,17 @@ export class KuehliCard extends HTML {
 
 /* ---------- Eigene Seite in der Seitenleiste ---------- */
 class KuehliPanel extends HTML {
+  set narrow(n) { this._schmal = n; this.menue(); }
+  /** Nur nötig, wenn die Seitenleiste nicht zu sehen ist */
+  menue() { const b = this.shadowRoot?.querySelector('button'); if (b) b.hidden = !this._schmal && this._hass?.dockedSidebar !== 'always_hidden'; }
   set hass(h) {
     if (!this.karte) {
-      this.attachShadow({ mode: 'open' }).innerHTML = '<style>:host{display:block;min-height:100%;background:var(--primary-background-color)}header{display:flex;align-items:center;gap:8px;min-height:56px;padding:env(safe-area-inset-top,0px) 12px 0}header button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--primary-text-color);cursor:pointer}header button svg{width:24px;height:24px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}h1{margin:0 4px;font-size:20px;font-weight:500;color:var(--primary-text-color)}main{max-width:1100px;margin:auto;padding:4px 12px calc(16px + env(safe-area-inset-bottom,0px))}</style><header><button aria-label="Menü"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><h1>Kühli</h1></header><main></main>';
+      this.attachShadow({ mode: 'open' }).innerHTML = '<style>:host{display:block;min-height:100%;background:var(--primary-background-color)}header{display:flex;align-items:center;gap:8px;min-height:56px;padding:env(safe-area-inset-top,0px) 12px 0}header button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--primary-text-color);cursor:pointer}header button[hidden]{display:none}header button svg{width:24px;height:24px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}h1{margin:0 4px;font-size:20px;font-weight:500;color:var(--primary-text-color)}main{max-width:1100px;margin:auto;padding:4px 12px calc(16px + env(safe-area-inset-bottom,0px))}</style><header><button aria-label="Menü"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><h1>Kühli</h1></header><main></main>';
       this.shadowRoot.querySelector('button').addEventListener('click', () => this.dispatchEvent(new Event('hass-toggle-menu', { bubbles: true, composed: true })));
       this.karte = document.createElement('kuehli-card'); this.karte.setConfig({});
       this.shadowRoot.querySelector('main').append(this.karte);
     }
-    this.karte.hass = h;
+    this._hass = h; this.karte.hass = h; this.menue();
   }
 }
 
